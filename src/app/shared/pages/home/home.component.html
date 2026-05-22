@@ -1,0 +1,17 @@
+<h3>canActivate</h3>
+<ul>
+  <li>
+    <a routerLink="account" [queryParams]="{account: 'admin', password: 123}">Account True</a> <br>
+  </li>
+  <li>
+    <a routerLink="account" [queryParams]="{account: 'xx', password: 00}">Account False</a>
+  </li>
+</ul>
+<br>
+
+<a routerLink="core" [queryParams]="{account: 'admin', password: 1}">Dashboard</a>
+<br>
+<a routerLink="core/leads" [queryParams]="{account: 'admin', password: 123}">Leads</a>
+
+
+<h1>Home</h1>
